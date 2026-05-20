@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px;
+    gap:60px;
+    flex-wrap:wrap;
+    position:relative;
+    overflow:hidden;
+}
+
+.circle{
+    position:absolute;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#38bdf8,#2563eb);
+    opacity:0.2;
+    top:-100px;
+    right:-100px;
+}
+
+.hero img{
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #38bdf8;
+    box-shadow:0 0 30px rgba(56,189,248,0.5);
+}
+
+.hero-text{
+    max-width:550px;
+}
+
+.hero-text h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero-text h1 span{
+    color:#38bdf8;
+}
+
+.hero-text p{
+    font-size:20px;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 28px;
+    background:#3b82f6;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* SECTION */
+
+section{
+    padding:100px 60px;
+}
+
+.section-title{
+    font-size:40px;
+    margin-bottom:30px;
+    color:#38bdf8;
+    text-align:center;
+}
+
+/* ABOUT */
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+    color:#cbd5e1;
+    font-size:18px;
+}
+
+/* SKILLS */
+
+.skills-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:20px 35px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.skill:hover{
+    background:#2563eb;
+}
+
+/* PROJECTS */
+
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:translateY(-8px);
+}
+
+.project h3{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+.project p{
+    color:#cbd5e1;
+    line-height:1.6;
+}
+
+/* CONTACT */
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+    color:#cbd5e1;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+    color:#94a3b8;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    nav{
+        padding:20px;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .hero-text h1{
+        font-size:40px;
+    }
+
+    .hero{
+        text-align:center;
+    }
+
+    .hero img{
+        width:250px;
+        height:250px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Deva</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+<div class="circle"></div>
+
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1000&auto=format&fit=crop" alt="Profile">
+
+<div class="hero-text">
+
+<h1>Hello, I'm <span>Deva</span></h1>
+
+<p>
+Frontend Web Developer passionate about building modern, responsive and interactive web applications using HTML, CSS and JavaScript.
+</p>
+
+<a href="#projects" class="btn">View Projects</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<p>
+I am a passionate web developer currently pursuing my engineering degree. I enjoy creating visually appealing and responsive websites. My interests include frontend development, UI/UX design and building interactive web applications using modern technologies. I continuously learn new skills and improve my knowledge through projects and internships.
+</p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Responsive Design</div>
+<div class="skill">GitHub</div>
+<div class="skill">UI/UX</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects-container">
+
+<div class="project">
+<h3>Navigation Menu</h3>
+<p>Interactive fixed navigation menu with hover and scroll effects.</p>
+</div>
+
+<div class="project">
+<h3>Stopwatch App</h3>
+<p>Modern stopwatch web application with lap functionality.</p>
+</div>
+
+<div class="project">
+<h3>Tic Tac Toe Game</h3>
+<p>Responsive Tic Tac Toe game with winner detection.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<p>Email: deva@example.com</p>
+<p>Phone: +91 9876543210</p>
+<p>Location: Chennai, Tamil Nadu</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+© 2026 Deva Portfolio Website
+</footer>
+
+</body>
+</html>
